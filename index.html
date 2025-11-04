@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="signUpFormContainer" class="card p-4" style="width: 30rem">
+      <h2 class="text text-center">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSveREt8DgllwN8dQNst4Q7ed79HVa9YQHU5A&s" alt="">
+        Sign Up Form</h2>
+      <form id="signUpForm">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="inputFirstName" class="form-label">First name</label>
+            <input
+              required
+              type="text"
+              class="form-control"
+              id="inputFirstName"
+            />
+          </div>
+          <div class="col-md-6">
+            <label for="inputLastName" class="form-label">Last name</label>
+            <input
+              required
+              type="text"
+              class="form-control"
+              id="inputLastName"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label for="inputEmail4" class="form-label">Email</label>
+            <input
+              required
+              type="email"
+              class="form-control"
+              id="inputEmail4"
+            />
+          </div>
+          <div class="col-md-6">
+            <label for="inputPassword4" class="form-label">Password</label>
+            <input
+              required
+              type="password"
+              class="form-control"
+              id="inputPassword4"
+            />
+          </div>
+          <div class="col-12">
+            <label for="inputNumber" class="form-label">Phone</label>
+            <input
+              required
+              type="number"
+              class="form-control"
+              id="inputAddress"
+              placeholder="####-######"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label for="inputCity" class="form-label">City</label>
+            <input required type="text" class="form-control" id="inputCity" />
+          </div>
+
+          <div class="col-12">
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                id="gridCheck"
+              />
+              <label class="form-check-label" for="gridCheck">
+                Check me out
+              </label>
+            </div>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn bg-color text-white">
+              Sign in
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div id="postApp" class="hidden">
+      <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img class="logo" src="https://www.silverservers.com/images/articles/1707518241_main_email-accounts-aliases-and-distribution-lists.jpg" alt="width:90px" height=""> Post App</a> 
+          <div class="profile-photo">
+            <img
+              src="data:image/jpeg;base64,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" alt="" width="90%" height="100%"
+              id="profilePhotoImg"
+              alt="Profile Photo"
+            />
+            <input
+              type="file"
+              id="profilePhotoInput"
+              accept="image/*"
+              style="display: none"
+            />
+          </div>
+        </div>
+      </nav>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="p-4 col-lg-4 col-md-6">
+            <div class="card p-2">
+              <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label"
+                  >Title:</label
+                >
+                <input
+                  id="title"
+                  type="text"
+                  class="form-control"
+                  id="exampleFormControlInput1"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label"
+                  >Description:</label
+                >
+                <textarea
+                  id="description"
+                  class="form-control"
+                  id="exampleFormControlTextarea1"
+                  rows="3"
+                ></textarea>
+
+                <div class="mt-3">
+                  <div class="images d-flex">
+                    <img
+                      onclick="selectImg('https:encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAkBpfOt3v9fiQQ4t2M7UBNO6VDFcWSy7LG07Cn7VAeR8SOdS03tdoLBnLK01mV4AWQE4&usqp=CAU')"
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAkBpfOt3v9fiQQ4t2M7UBNO6VDFcWSy7LG07Cn7VAeR8SOdS03tdoLBnLK01mV4AWQE4&usqp=CAU"
+                      class="bg-img"
+                      alt=""
+                    />
+                    <img
+                      onclick="selectImg('https:encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHR07Pwi8arBpTCXQ0v2DY5GDbmqzoVsSm_v5kcmL3_5qzTOqy1M09MgUPywaEZmHE0pQ&usqp=CAU')"
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHR07Pwi8arBpTCXQ0v2DY5GDbmqzoVsSm_v5kcmL3_5qzTOqy1M09MgUPywaEZmHE0pQ&usqp=CAU"
+                      class="bg-img"
+                      alt=""
+                    />
+                    <img
+                      onclick="selectImg('https:png.pngtree.com/thumb_back/fh260/background/20241031/pngtree-warm-orange-watercolor-background-texture-image_16475219.jpg')"
+                      src="https://png.pngtree.com/thumb_back/fh260/background/20241031/pngtree-warm-orange-watercolor-background-texture-image_16475219.jpg"
+                      class="bg-img"
+                      alt=""
+                    />
+                    <img
+                      onclick="selectImg('https:encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNxjaWJr_V457ThM6lHsJKgenG7shiEW0LL9bUqrwT8Q5bhpPrPcESepO92R8DWiu8KsI&usqp=CAU')" width="900px"
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNxjaWJr_V457ThM6lHsJKgenG7shiEW0LL9bUqrwT8Q5bhpPrPcESepO92R8DWiu8KsI&usqp=CAU"
+                      class="bg-img"
+                      alt=""
+                    />
+                    <img
+                      onclick="selectImg('https:encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTFTbsU38BBiCvSIgVsd4Zl37ssNrAtEbQbBH6yzowUX1MjhHY1J7EPZhiiPo-X90P6HI&usqp=CAU')"
+                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTFTbsU38BBiCvSIgVsd4Zl37ssNrAtEbQbBH6yzowUX1MjhHY1J7EPZhiiPo-X90P6HI&usqp=CAU"
+                      class="bg-img"
+                      alt=""
+                    />
+                  </div>
+                </div>
+
+                <div class="mt-3">
+                  <button onclick="post()" class="btn postBtn">Post</button>
+                </div>
+              </div>
+            </div>
+          </div> 
+          <div id="post" class="p-4 col-lg-8 col-md-6"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="app.js"></script>
+  </body>
+</html>
